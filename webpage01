@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>NiT</title>
+    <link rel="icon" href="logo.png"/>
+	<style>
+	  div{
+	   width:300px;
+	   box-shadow:0 0 10px blue;
+	   border-radius:15px;
+	   background:skyblue;
+	   margin:auto;
+	   padding:15px;	   
+	  }
+	  div:hover{
+  	   box-shadow:0 0 20px red;
+	   background:lightgreen;
+	  }
+	</style>
+  </head>
+  <body>
+	<div>
+	  <h2 align="center"><u>Registration Form</u></h2>
+	  <form action="reg.html" autocomplete="off">
+	  	<label for="fna">Fullname</label> <span>*</span> <br>
+		<input type="text" id="fna" name="fna" required autofocus>
+		<br> <br>
+		<label for="em">EmailId</label> <span>*</span>
+		<br>
+		<input type="email" id="em" name="em" required> 
+		<br> <br>
+		<label for="ph">Contact number</label>
+		<span>*</span> <br>
+		<input type="number" id="ph" name="ph" required min="6000000000" max="9999999999">
+		<br> <br>
+		<label for="dob">Date of Birth</label> <br>
+		<input type="date" id="dob" name="dob">
+		<br> <br>
+		<label>Gender:</label> <br>
+		<input type="radio" id="gen1" name="gen">
+		<label for="gen1">Male</label> &nbsp; 
+		<input type="radio" id="gen2" name="gen">
+		<label for="gen2">Female</label> &nbsp; 
+		<input type="radio" id="gen3" name="gen">
+		<label for="gen3">Others</label>
+		<br> <br>
+		<label>Which Course?</label> <br>
+		<select id="course" name="course">
+		  <option value="jfs">Java Full Stack</option>
+		  <option value="pfs">Python Full Stack</option>
+		  <option value="dnfs">Dot.Net Full Stack</option>
+		  <option value="uifs" selected>UI Full Stack</option>
+		</select>
+		<br> <br>
+		<label for="mot">Mode of Training</label> <br>
+		<select id="mot" name="mot">
+		  <option value="">select type of training</option>
+		  <option value="ct">Classroom Traning</option>
+		  <option value="ot">Online Traning</option>
+		  <option value="pmt">Placement Traning</option>
+		  <option value="pt">Project Traning</option>
+		  <option value="intr">Internship</option>	
+		</select>
+		<br> <br>
+		<input type="checkbox" id="tc" required> <label for="tc">I Accepted All Trems & Conditions</label>
+		<br>
+		<p align="center">
+		  <button type="submit">Register Now</button>
+		</p>
+	  </form>
+	</div>
+  </body>
+</html>
